@@ -18,6 +18,20 @@ follows Semantic Versioning (MAJOR.MINOR.PATCH) where practical.
 ## Removed
 - None.
 
+# [0.3.0] - 2026-12-27
+## Added
+- Product roadmap (`ROADMAP.md`) for Phases 4–8: session-gated personal data, stronger pattern grouping, a weekly React dashboard, next-action tips, and PR workflow reminders.
+
+## Changed
+- CONTRIBUTING requires test-driven development for behavior changes from Phase 4 forward.
+- README status names the current version and points at the roadmap.
+
+## Fixed
+- None.
+
+## Removed
+- None.
+
 # [0.2.0] - 2026-11-21
 ## Added
 - `GET /patterns` returns repeated review-feedback groups for a repository (`repositoryId`) or a pull-request author (`author`).
