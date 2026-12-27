@@ -5,7 +5,7 @@
 **Second ship:** something that intervenes in the PR workflow.  
 **Not in scope yet:** multi-tenant SaaS billing, org-wide admin, marketplace GitHub App for strangers.
 
-## Where you are (v0.2.0)
+## Where you are (v0.3.0)
 
 ```mermaid
 flowchart LR
